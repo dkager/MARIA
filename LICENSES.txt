@@ -1344,7 +1344,7 @@ SOFTWARE.
 --------------------------------------------------------------------------------
 MIT License
 Used by:
-  - mathcat 0.7.9-alpha.1 (https://github.com/daisy/MathCAT)
+  - mathcat 0.7.15-alpha.1 (https://github.com/daisy/MathCAT)
 
 MIT License
 
